@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Tokyo Adventure</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .hero {
+      background: url('./images/shibuya.jpg') center/cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 5px black;
+    }
+    .section-img {
+      height: 300px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer; /* show it's clickable */
+    }
+    .photo-info {
+      display: none; /* hidden by default */
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 0 0 10px 10px;
+      margin-top: 10px;
+      text-align: center;
+      animation: slideUp 0.3s ease;
+    }
+    @keyframes slideUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<div class="text-center">
+  <img src="./images/front.png" alt="front" class="img-fluid w-40">
+</div>
+</div>
+  <div class="text-center">
+    <h1 class="display-3" style="font-weight: 900; letter-spacing: 3px;">TOKYO ADVENTURE</h1>
+    <p class="lead">Where tradition meets tomorrow</p>
+  </div>
+</div>
+
+<!-- ✅ Video Section -->
+<div class="container my-5 text-center">
+  
+  <video autoplay loop controls width="80%">
+    <source src="./video/japan.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<!-- About Tokyo -->
+<div class="container py-5">
+  <h2 class="text-center mb-4">DISCOVER TOKYO</h2>
+  <div class="row">
+    <div class="col-md-6">
+      <img src="./images/Temple.jpg" alt="Senso-ji Temple" class="section-img" onclick="toggleInfo('templeInfo')">
+      <div id="templeInfo" class="photo-info">
+        <h5>Senso-ji Temple</h5>
+        <p>Senso-ji is Tokyo’s oldest temple, located in Asakusa. It’s a symbol of tradition and spirituality amidst the modern city.</p>
+      </div>
+    </div>
+    <div class="col-md-6 d-flex align-items-center">
+      <p>
+        Tokyo is a city of contrasts — neon-lit skyscrapers stand beside ancient temples. 
+        Explore Shibuya Crossing, marvel at Tokyo Skytree, and find peace under cherry blossoms.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Highlights -->
+<div class="container py-5">
+  <h2 class="text-center mb-4">HIGHLIGHTS</h2>
+  <div class="row text-center">
+    <!-- Tokyo Skytree -->
+    <div class="col-md-4">
+      <img src="./images/Tokyo Skytree.jpg" alt="Tokyo Skytree" class="section-img" onclick="toggleInfo('skytreeInfo')">
+      <div id="skytreeInfo" class="photo-info">
+        <h5>Tokyo Skytree</h5>
+        <p>
+          Tokyo Skytree is the tallest tower in Japan, standing at 634 meters. 
+          It offers panoramic views of Tokyo from its observation decks. 
+          The tower also houses shopping, dining, and an aquarium, making it a popular destination.
+        </p>
+      </div>
+    </div>
+
+    <!-- Cherry Blossoms -->
+    <div class="col-md-4">
+      <img src="./images/Cherry Blossoms.jpg" alt="Cherry Blossoms" class="section-img" onclick="toggleInfo('blossomsInfo')">
+      <div id="blossomsInfo" class="photo-info">
+        <h5>Cherry Blossoms</h5>
+        <p>
+          Every spring, Tokyo’s parks are filled with cherry blossoms in full bloom. 
+          Hanami, or flower-viewing parties, are a beloved tradition during this season. 
+          The blossoms symbolize renewal and the fleeting beauty of life in Japanese culture.
+        </p>
+      </div>
+    </div>
+
+    <!-- Shibuya Crossing -->
+    <div class="col-md-4">
+      <img src="./images/Shibuya Crossing.jpg" alt="Shibuya Crossing" class="section-img" onclick="toggleInfo('shibuyaInfo')">
+      <div id="shibuyaInfo" class="photo-info">
+        <h5>Shibuya Crossing</h5>
+        <p>
+          Shibuya Crossing is the busiest pedestrian intersection in the world. 
+          Thousands of people cross from all directions when the lights turn green. 
+          It has become a symbol of Tokyo’s fast-paced urban energy and modern lifestyle.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tsukiji Market -->
+    <div class="col-md-4">
+      <img src="./images/market.jpg" alt="Tsukiji Market" class="section-img" onclick="toggleInfo('marketInfo')">
+      <div id="marketInfo" class="photo-info">
+        <h5>Tsukiji Market</h5>
+        <p>
+          Tsukiji Market was once the largest wholesale fish market in the world. 
+          It was famous for its early morning tuna auctions and fresh seafood stalls. 
+          Today, the outer market remains a lively spot for street food and local delicacies.
+        </p>
+      </div>
+    </div>
+
+    <!-- Mount Fuji -->
+    <div class="col-md-4">
+      <img src="./images/fuji.jpg" alt="Mount Fuji" class="section-img" onclick="toggleInfo('fujiInfo')">
+      <div id="fujiInfo" class="photo-info">
+        <h5>Mount Fuji</h5>
+        <p>
+          Mount Fuji is Japan’s highest mountain, rising to 3,776 meters. 
+          It is a UNESCO World Heritage Site and a sacred symbol in Japanese culture. 
+          Visitors can enjoy climbing trails, scenic views, and nearby hot springs.
+        </p>
+      </div>
+    </div>
+
+    <!-- Imperial Palace -->
+    <div class="col-md-4">
+      <img src="./images/imperlial.jpg" alt="Imperial Palace" class="section-img" onclick="toggleInfo('imperialInfo')">
+      <div id="imperialInfo" class="photo-info">
+        <h5>Imperial Palace</h5>
+        <p>
+          The Imperial Palace is the residence of Japan’s Emperor, located in central Tokyo. 
+          It is surrounded by moats, stone walls, and beautiful gardens open to the public. 
+          The palace grounds reflect Japan’s history, blending tradition with modern governance.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>© 2025 Tokyo Adventure | Designed with Saja Boys</p>
+</footer>
+
+<!-- Toggle Script -->
+<script>
+  function toggleInfo(id) {
+    const info = document.getElementById(id);
+    info.style.display = (info.style.display === "none" || info.style.display === "") ? "block" : "none";
+  }
+</script>
+
+</body>
+</html>
